@@ -4,7 +4,7 @@ A mobile friendly, static business card for Ameer Ali at PTV RMC. The page inclu
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the site whenever `main` is updated. In the GitHub repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. After the first successful run, the card will be available at `https://web3saad.github.io/ameer-card/` (if GitHub Pages is enabled for the repository).
+GitHub Pages is configured to publish the root of the `main` branch. Push updates to `main` to publish them. The card is available at `https://web3saad.github.io/ameer-card/`.
 
 ## Profile photo
 
